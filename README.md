@@ -9,7 +9,7 @@
 
 **DoughDiary** is a strict personal budget tracker that automatically splits every income using the 50/30/20/10 rule — 50% Savings, 30% Needs, 20% Wants, and 10% Tithes. No fluff, no excuses. Every cedi is accounted for.
 
-🔗 **Live Demo** — [Coming Soon](#)
+🔗 **Live Demo** — [doughdiary.netlify.app](https://doughdiary.netlify.app)
 
 ---
 
@@ -61,8 +61,6 @@ npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-**Default password:** `Mayas123`
 
 ### Build for Production
 
